@@ -1,0 +1,6 @@
+@back_blog_HostAddress = http://localhost:5029
+
+GET {{back_blog_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
